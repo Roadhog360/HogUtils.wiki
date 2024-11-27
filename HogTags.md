@@ -1,4 +1,3 @@
-# HogTags
 HogTags are a rough equivalent to the modern tagging system. [Fabric Common Tags](https://fabricmc.net/wiki/community:common_tags#biome_tags) are the preferred standard, where [vanilla tags](https://minecraft.wiki/w/Tag) are used when there is no Fabric Common equivalent.
 
 Current tag pools
