@@ -20,7 +20,7 @@ This feature cannot be toggled off via the configs. A user may add/remove tags w
 # Usage
 When blocks or items are tagged, you may either tag a specific metadata, or `OreDictionary.WILDCARD_VALUE` which will apply the tag to any meta called for the block.
 
-### Adding/Removing tags via code
+## Adding/Removing tags via code
 The base functions for adding tags to/from objects can be found in [HogTags.java](https://github.com/Roadhog360/HogUtils/blob/main/src/main/java/roadhog360/hogutils/api/hogtags/HogTags.java). However, these should only really be used if you are adding your own custom tag container. For adding tags to the existing tag containers, see [HogTagsHelper.java](https://github.com/Roadhog360/HogUtils/blob/main/src/main/java/roadhog360/hogutils/api/hogtags/HogTagsHelper.java).
 
 ## Adding/Removing tags via CraftTweaker
