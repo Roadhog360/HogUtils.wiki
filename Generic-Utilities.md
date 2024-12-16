@@ -8,9 +8,5 @@ Utilities for registering recipes to sort them before or after vanilla recipes. 
 
 This class also has a **sanitization check** for every recipe passed through it, meaning anything passed in that is null or not registered, prevents the entire recipe from being registered. This allows you to conveniently register recipes that depend on items that may not be guaranteed to be present, such as modded items or any toggleable items of your own, as HogUtils will check if everything is available before proceeding. **This also means that recipes should registered __AFTER__ all blocks present have already been initialized!**
 
-# PlaySoundAtEntityEvent edit
-Edited to unfinalize volume and pitch, as well as making the call to playSound use the unfinalized values.
-You can also utilize the sanity checking functionality by using the `validateItems` function, which will perform the sanity check on any ItemStack, Item or Block passed in whilst ignoring anything from other types. This is how the strings and chars present in regular recipe definitions do not automatically ruin the validation.
-
 # [LoadedMod](https://github.com/Roadhog360/HogUtils/blob/main/src/main/java/roadhog360/hogutils/api/utils/LoadedMod.java)
 An easy way for you to reference mods, without having to memorize their ID every time. It stores the loaded mod state as well as the version and mod name for you to reference. It additionally comes with helper functions to check the currently loaded version of the mod the instance is referencing, and helper functions to compare said version with any arbitrary version number. This is useful if you want to check if a certain version of a mod is loaded before referencing code from it, such as if you reference code that is only present after a specific version of the referenced mod.
