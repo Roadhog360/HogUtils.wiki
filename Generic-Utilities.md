@@ -1,7 +1,7 @@
 Along with the class bluntly named [GenericUtils](https://github.com/Roadhog360/HogUtils/blob/main/src/main/java/roadhog360/hogutils/api/utils/GenericUtils.java), there are a handful of different random miscellaneous utils, which may not be rich enough for their own pages. This page will go over them.
 
 # [FastRandom](https://github.com/Roadhog360/HogUtils/blob/main/src/main/java/roadhog360/hogutils/api/utils/FastRandom.java)
-Xoshiro256** random, its speed is superior to the default Random implementation found in Java, but does not produce the same results for the same seed.
+Xoshiro256** random, its speed is superior to the default Random implementation found in Java, but does not produce the same results when given the same seed compared to Java's stock random.
 
 # [RecipeHelper](https://github.com/Roadhog360/HogUtils/blob/main/src/main/java/roadhog360/hogutils/api/utils/RecipeHelper.java)
 Utilities for registering recipes to sort them before or after vanilla recipes. In this case, recipes are first-come-first-serve, meaning the ones registered first, or lower in the list, gets priority. For example, if you wanted to add a door of a custom wood type, you could register it as a high priority recipe to guarantee it is sorted before recipes registered under vanilla classes, which means your wood type door would take precedent over the OreDictionary-based one in the game by default, allowing your door to exist alongside vanilla doors without modifying or removing their recipes.
